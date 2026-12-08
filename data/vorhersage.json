@@ -1,0 +1,718 @@
+{
+ "erstellt": "2026-12-08T08:37+00:00",
+ "orte": [
+  {
+   "name": "Plauen",
+   "lat": 50.495,
+   "lon": 12.138,
+   "naechte": [
+    {
+     "datum": "2026-12-08",
+     "datum_text": "Di 8.12.",
+     "ereignisse": {
+      "sonnenuntergang": "16:07",
+      "sonnenaufgang": "07:59",
+      "astro_dunkel_ab": "18:07",
+      "astro_dunkel_bis": "05:59",
+      "nautisch_dunkel_ab": "17:27",
+      "nautisch_dunkel_bis": "06:39",
+      "mond_aufgang": null,
+      "mond_untergang": null,
+      "mond_prozent": 0,
+      "mond_oben_bei_start": false
+     },
+     "sterne": {
+      "score": 0,
+      "fenster": "19–21 Uhr",
+      "begruendung": "Wolken Ø 100 %, kaum Mondlicht, dunkel ab 18:07",
+      "stunden": [
+       {
+        "zeit": "19:00",
+        "score": 0
+       },
+       {
+        "zeit": "20:00",
+        "score": 0
+       },
+       {
+        "zeit": "21:00",
+        "score": 0
+       },
+       {
+        "zeit": "22:00",
+        "score": 0
+       },
+       {
+        "zeit": "23:00",
+        "score": 0
+       },
+       {
+        "zeit": "00:00",
+        "score": 0
+       },
+       {
+        "zeit": "01:00",
+        "score": 0
+       },
+       {
+        "zeit": "02:00",
+        "score": 0
+       },
+       {
+        "zeit": "03:00",
+        "score": 0
+       },
+       {
+        "zeit": "04:00",
+        "score": 0
+       },
+       {
+        "zeit": "05:00",
+        "score": 0
+       }
+      ]
+     },
+     "nebel": {
+      "score": 56,
+      "fenster": "18–20 Uhr",
+      "begruendung": "Feuchte 94 %, Taupunkt-Abstand 0,9 °C, Wind 10 km/h, Sicht 4,4 km",
+      "stunden": [
+       {
+        "zeit": "16:00",
+        "score": 50
+       },
+       {
+        "zeit": "17:00",
+        "score": 50
+       },
+       {
+        "zeit": "18:00",
+        "score": 58
+       },
+       {
+        "zeit": "19:00",
+        "score": 54
+       },
+       {
+        "zeit": "20:00",
+        "score": 53
+       },
+       {
+        "zeit": "21:00",
+        "score": 58
+       },
+       {
+        "zeit": "22:00",
+        "score": 45
+       },
+       {
+        "zeit": "23:00",
+        "score": 36
+       },
+       {
+        "zeit": "00:00",
+        "score": 35
+       },
+       {
+        "zeit": "01:00",
+        "score": 37
+       },
+       {
+        "zeit": "02:00",
+        "score": 35
+       },
+       {
+        "zeit": "03:00",
+        "score": 35
+       },
+       {
+        "zeit": "04:00",
+        "score": 36
+       },
+       {
+        "zeit": "05:00",
+        "score": 32
+       },
+       {
+        "zeit": "06:00",
+        "score": 30
+       },
+       {
+        "zeit": "07:00",
+        "score": 40
+       }
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-09",
+     "datum_text": "Mi 9.12.",
+     "ereignisse": {
+      "sonnenuntergang": "16:07",
+      "sonnenaufgang": "08:00",
+      "astro_dunkel_ab": "18:07",
+      "astro_dunkel_bis": "06:00",
+      "nautisch_dunkel_ab": "17:27",
+      "nautisch_dunkel_bis": "06:40",
+      "mond_aufgang": null,
+      "mond_untergang": null,
+      "mond_prozent": 1,
+      "mond_oben_bei_start": false
+     },
+     "sterne": {
+      "score": 0,
+      "fenster": "19–21 Uhr",
+      "begruendung": "Wolken Ø 98 %, kaum Mondlicht, dunkel ab 18:07",
+      "stunden": [
+       {
+        "zeit": "19:00",
+        "score": 0
+       },
+       {
+        "zeit": "20:00",
+        "score": 0
+       },
+       {
+        "zeit": "21:00",
+        "score": 0
+       },
+       {
+        "zeit": "22:00",
+        "score": 0
+       },
+       {
+        "zeit": "23:00",
+        "score": 0
+       },
+       {
+        "zeit": "00:00",
+        "score": 0
+       },
+       {
+        "zeit": "01:00",
+        "score": 0
+       },
+       {
+        "zeit": "02:00",
+        "score": 0
+       },
+       {
+        "zeit": "03:00",
+        "score": 0
+       },
+       {
+        "zeit": "04:00",
+        "score": 0
+       },
+       {
+        "zeit": "05:00",
+        "score": 0
+       },
+       {
+        "zeit": "06:00",
+        "score": 0
+       }
+      ]
+     },
+     "nebel": {
+      "score": 46,
+      "fenster": "03–05 Uhr",
+      "begruendung": "Feuchte 92 %, Taupunkt-Abstand 1,2 °C, Wind 10 km/h, Sicht 6,9 km",
+      "stunden": [
+       {
+        "zeit": "16:00",
+        "score": 13
+       },
+       {
+        "zeit": "17:00",
+        "score": 37
+       },
+       {
+        "zeit": "18:00",
+        "score": 23
+       },
+       {
+        "zeit": "19:00",
+        "score": 26
+       },
+       {
+        "zeit": "20:00",
+        "score": 24
+       },
+       {
+        "zeit": "21:00",
+        "score": 30
+       },
+       {
+        "zeit": "22:00",
+        "score": 45
+       },
+       {
+        "zeit": "23:00",
+        "score": 36
+       },
+       {
+        "zeit": "00:00",
+        "score": 43
+       },
+       {
+        "zeit": "01:00",
+        "score": 42
+       },
+       {
+        "zeit": "02:00",
+        "score": 45
+       },
+       {
+        "zeit": "03:00",
+        "score": 47
+       },
+       {
+        "zeit": "04:00",
+        "score": 46
+       },
+       {
+        "zeit": "05:00",
+        "score": 33
+       },
+       {
+        "zeit": "06:00",
+        "score": 36
+       },
+       {
+        "zeit": "07:00",
+        "score": 37
+       }
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-10",
+     "datum_text": "Do 10.12.",
+     "ereignisse": {
+      "sonnenuntergang": "16:07",
+      "sonnenaufgang": "08:01",
+      "astro_dunkel_ab": "18:07",
+      "astro_dunkel_bis": "06:01",
+      "nautisch_dunkel_ab": "17:27",
+      "nautisch_dunkel_bis": "06:41",
+      "mond_aufgang": null,
+      "mond_untergang": "16:48",
+      "mond_prozent": 3,
+      "mond_oben_bei_start": true
+     },
+     "sterne": {
+      "score": 0,
+      "fenster": "19–21 Uhr",
+      "begruendung": "Wolken Ø 100 %, kaum Mondlicht, dunkel ab 18:07",
+      "stunden": [
+       {
+        "zeit": "19:00",
+        "score": 0
+       },
+       {
+        "zeit": "20:00",
+        "score": 0
+       },
+       {
+        "zeit": "21:00",
+        "score": 0
+       },
+       {
+        "zeit": "22:00",
+        "score": 0
+       },
+       {
+        "zeit": "23:00",
+        "score": 0
+       },
+       {
+        "zeit": "00:00",
+        "score": 0
+       },
+       {
+        "zeit": "01:00",
+        "score": 0
+       },
+       {
+        "zeit": "02:00",
+        "score": 0
+       },
+       {
+        "zeit": "03:00",
+        "score": 0
+       },
+       {
+        "zeit": "04:00",
+        "score": 0
+       },
+       {
+        "zeit": "05:00",
+        "score": 0
+       },
+       {
+        "zeit": "06:00",
+        "score": 0
+       }
+      ]
+     },
+     "nebel": {
+      "score": 50,
+      "fenster": "16–18 Uhr",
+      "begruendung": "Feuchte 94 %, Taupunkt-Abstand 1,0 °C, Wind 18 km/h, Sicht 3,8 km",
+      "stunden": [
+       {
+        "zeit": "16:00",
+        "score": 52
+       },
+       {
+        "zeit": "17:00",
+        "score": 49
+       },
+       {
+        "zeit": "18:00",
+        "score": 49
+       },
+       {
+        "zeit": "19:00",
+        "score": 41
+       },
+       {
+        "zeit": "20:00",
+        "score": 36
+       },
+       {
+        "zeit": "21:00",
+        "score": 29
+       },
+       {
+        "zeit": "22:00",
+        "score": 22
+       },
+       {
+        "zeit": "23:00",
+        "score": 22
+       },
+       {
+        "zeit": "00:00",
+        "score": 16
+       },
+       {
+        "zeit": "01:00",
+        "score": 25
+       },
+       {
+        "zeit": "02:00",
+        "score": 23
+       },
+       {
+        "zeit": "03:00",
+        "score": 0
+       },
+       {
+        "zeit": "04:00",
+        "score": 37
+       },
+       {
+        "zeit": "05:00",
+        "score": 13
+       },
+       {
+        "zeit": "06:00",
+        "score": 8
+       },
+       {
+        "zeit": "07:00",
+        "score": 9
+       }
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-11",
+     "datum_text": "Fr 11.12.",
+     "ereignisse": {
+      "sonnenuntergang": "16:07",
+      "sonnenaufgang": "08:02",
+      "astro_dunkel_ab": "18:07",
+      "astro_dunkel_bis": "06:02",
+      "nautisch_dunkel_ab": "17:27",
+      "nautisch_dunkel_bis": "06:42",
+      "mond_aufgang": null,
+      "mond_untergang": "17:54",
+      "mond_prozent": 8,
+      "mond_oben_bei_start": true
+     },
+     "sterne": {
+      "score": 0,
+      "fenster": "19–21 Uhr",
+      "begruendung": "Wolken Ø 100 %, kaum Mondlicht, dunkel ab 18:07",
+      "stunden": [
+       {
+        "zeit": "19:00",
+        "score": 0
+       },
+       {
+        "zeit": "20:00",
+        "score": 0
+       },
+       {
+        "zeit": "21:00",
+        "score": 0
+       },
+       {
+        "zeit": "22:00",
+        "score": 0
+       },
+       {
+        "zeit": "23:00",
+        "score": 0
+       },
+       {
+        "zeit": "00:00",
+        "score": 0
+       },
+       {
+        "zeit": "01:00",
+        "score": 0
+       },
+       {
+        "zeit": "02:00",
+        "score": 0
+       },
+       {
+        "zeit": "03:00",
+        "score": 0
+       },
+       {
+        "zeit": "04:00",
+        "score": 0
+       },
+       {
+        "zeit": "05:00",
+        "score": 0
+       },
+       {
+        "zeit": "06:00",
+        "score": 0
+       }
+      ]
+     },
+     "nebel": {
+      "score": 46,
+      "fenster": "23–01 Uhr",
+      "begruendung": "Feuchte 93 %, Taupunkt-Abstand 1,0 °C, Wind 12 km/h, Sicht 8,3 km",
+      "stunden": [
+       {
+        "zeit": "16:00",
+        "score": 4
+       },
+       {
+        "zeit": "17:00",
+        "score": 10
+       },
+       {
+        "zeit": "18:00",
+        "score": 19
+       },
+       {
+        "zeit": "19:00",
+        "score": 20
+       },
+       {
+        "zeit": "20:00",
+        "score": 0
+       },
+       {
+        "zeit": "21:00",
+        "score": 0
+       },
+       {
+        "zeit": "22:00",
+        "score": 0
+       },
+       {
+        "zeit": "23:00",
+        "score": 49
+       },
+       {
+        "zeit": "00:00",
+        "score": 43
+       },
+       {
+        "zeit": "01:00",
+        "score": 41
+       },
+       {
+        "zeit": "02:00",
+        "score": 42
+       },
+       {
+        "zeit": "03:00",
+        "score": 42
+       },
+       {
+        "zeit": "04:00",
+        "score": 42
+       },
+       {
+        "zeit": "05:00",
+        "score": 43
+       },
+       {
+        "zeit": "06:00",
+        "score": 44
+       },
+       {
+        "zeit": "07:00",
+        "score": 45
+       }
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-12",
+     "datum_text": "Sa 12.12.",
+     "ereignisse": {
+      "sonnenuntergang": "16:07",
+      "sonnenaufgang": "08:03",
+      "astro_dunkel_ab": "18:07",
+      "astro_dunkel_bis": "06:03",
+      "nautisch_dunkel_ab": "17:27",
+      "nautisch_dunkel_bis": "06:43",
+      "mond_aufgang": null,
+      "mond_untergang": "19:03",
+      "mond_prozent": 13,
+      "mond_oben_bei_start": true
+     },
+     "sterne": {
+      "score": 9,
+      "fenster": "03–05 Uhr",
+      "begruendung": "Wolken Ø 57 %, kaum Mondlicht, dunkel ab 18:07",
+      "stunden": [
+       {
+        "zeit": "19:00",
+        "score": 0
+       },
+       {
+        "zeit": "20:00",
+        "score": 0
+       },
+       {
+        "zeit": "21:00",
+        "score": 0
+       },
+       {
+        "zeit": "22:00",
+        "score": 0
+       },
+       {
+        "zeit": "23:00",
+        "score": 0
+       },
+       {
+        "zeit": "00:00",
+        "score": 0
+       },
+       {
+        "zeit": "01:00",
+        "score": 0
+       },
+       {
+        "zeit": "02:00",
+        "score": 0
+       },
+       {
+        "zeit": "03:00",
+        "score": 0
+       },
+       {
+        "zeit": "04:00",
+        "score": 18
+       },
+       {
+        "zeit": "05:00",
+        "score": 0
+       },
+       {
+        "zeit": "06:00",
+        "score": 0
+       }
+      ]
+     },
+     "nebel": {
+      "score": 42,
+      "fenster": "01–03 Uhr",
+      "begruendung": "Feuchte 91 %, Taupunkt-Abstand 1,4 °C, Wind 10 km/h, Sicht 10,3 km",
+      "stunden": [
+       {
+        "zeit": "16:00",
+        "score": 44
+       },
+       {
+        "zeit": "17:00",
+        "score": 35
+       },
+       {
+        "zeit": "18:00",
+        "score": 26
+       },
+       {
+        "zeit": "19:00",
+        "score": 24
+       },
+       {
+        "zeit": "20:00",
+        "score": 26
+       },
+       {
+        "zeit": "21:00",
+        "score": 25
+       },
+       {
+        "zeit": "22:00",
+        "score": 27
+       },
+       {
+        "zeit": "23:00",
+        "score": 37
+       },
+       {
+        "zeit": "00:00",
+        "score": 37
+       },
+       {
+        "zeit": "01:00",
+        "score": 41
+       },
+       {
+        "zeit": "02:00",
+        "score": 43
+       },
+       {
+        "zeit": "03:00",
+        "score": 38
+       },
+       {
+        "zeit": "04:00",
+        "score": 37
+       },
+       {
+        "zeit": "05:00",
+        "score": 36
+       },
+       {
+        "zeit": "06:00",
+        "score": 36
+       },
+       {
+        "zeit": "07:00",
+        "score": 34
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
