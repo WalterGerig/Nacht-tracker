@@ -1,0 +1,44 @@
+{
+  "zeitzone": "Europe/Berlin",
+  "ntfy_server": "https://ntfy.sh",
+  "benachrichtigung": {
+    "ab_score": 60,
+    "naechte": 2
+  },
+  "vorhersage_naechte": 5,
+  "orte": [
+    {
+      "name": "Plauen",
+      "lat": 50.495,
+      "lon": 12.138,
+      "hoehe_m": 380,
+      "sterne_melden": true,
+      "nebel_melden": true
+    }
+  ],
+  "sterne": {
+    "bewoelkung_gut": 20,
+    "bewoelkung_schlecht": 60,
+    "regen_ab_mm": 0.1,
+    "dunst_feuchte_ab": 95,
+    "dunst_faktor": 0.85,
+    "mond_ignorieren_unter_prozent": 15,
+    "mond_strafe": 0.6,
+    "gute_stunde_ab": 60,
+    "min_stunden": 2
+  },
+  "nebel": {
+    "ende_uhrzeit": 8,
+    "taupunkt_abstand_gut": 1.0,
+    "taupunkt_abstand_schlecht": 3.0,
+    "feuchte_gut": 97,
+    "feuchte_schlecht": 88,
+    "wind_gut_kmh": 5,
+    "wind_schlecht_kmh": 15,
+    "sicht_gut_m": 1000,
+    "sicht_schlecht_m": 5000,
+    "regen_stopp_mm": 1.0,
+    "gute_stunde_ab": 60,
+    "min_stunden": 2
+  }
+}

@@ -1,0 +1,74 @@
+name: Nachtwecker
+
+on:
+  schedule:
+    # GitHub rechnet in UTC. Beide Zeilen = ca. 15:05 Uhr deutscher Zeit:
+    # 13:05 UTC im Sommer (MESZ), 14:05 UTC im Winter (MEZ).
+    # Der Schritt "Uhrzeit prüfen" lässt jeweils den falschen Lauf aus.
+    - cron: "5 13 * * *"
+    - cron: "5 14 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Testnachricht schicken, auch wenn keine gute Nacht ansteht"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nachtwecker
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Uhrzeit prüfen (Sommer-/Winterzeit)
+        id: zeit
+        env:
+          ZEITPLAN: ${{ github.event.schedule }}
+        run: |
+          versatz=$(TZ=Europe/Berlin date +%z)
+          laufen=true
+          if [ "$ZEITPLAN" = "5 13 * * *" ] && [ "$versatz" != "+0200" ]; then laufen=false; fi
+          if [ "$ZEITPLAN" = "5 14 * * *" ] && [ "$versatz" != "+0100" ]; then laufen=false; fi
+          echo "Zeitplan='$ZEITPLAN' Versatz=$versatz -> laufen=$laufen"
+          echo "laufen=$laufen" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.zeit.outputs.laufen == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.zeit.outputs.laufen == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Abhängigkeiten installieren
+        if: steps.zeit.outputs.laufen == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Nächte prüfen und ggf. benachrichtigen
+        if: steps.zeit.outputs.laufen == 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ "${{ inputs.test }}" = "true" ]; then
+            python -m nachtwecker --test
+          else
+            python -m nachtwecker
+          fi
+
+      - name: Vorhersage speichern (für die spätere Web-App)
+        if: steps.zeit.outputs.laufen == 'true'
+        run: |
+          git config user.name "nachtwecker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/vorhersage.json
+          if git diff --cached --quiet; then echo "Keine Änderung."; exit 0; fi
+          git commit -m "Vorhersage aktualisiert"
+          git pull --rebase
+          git push
