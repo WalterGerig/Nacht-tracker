@@ -7,6 +7,10 @@ on:
     # Der Schritt "Uhrzeit prüfen" lässt jeweils den falschen Lauf aus.
     - cron: "5 13 * * *"
     - cron: "5 14 * * *"
+  push:
+    # Einstellungen in der App geändert -> Übersicht neu berechnen (ohne Nachricht)
+    branches: [main]
+    paths: [config.json]
   workflow_dispatch:
     inputs:
       test:
@@ -56,7 +60,9 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
-          if [ "${{ inputs.test }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python -m nachtwecker --trocken
+          elif [ "${{ inputs.test }}" = "true" ]; then
             python -m nachtwecker --test
           else
             python -m nachtwecker

@@ -77,15 +77,16 @@ def main(argv=None):
         print("Fehler: NTFY_TOPIC ist nicht gesetzt.", file=sys.stderr)
         return 1
     server = cfg.get("ntfy_server", "https://ntfy.sh")
+    app_url = cfg.get("app_url")
 
     if meldungen:
         benachrichtigung.sende(server, topic, "Gute Fotonacht in Sicht!", "\n\n".join(meldungen),
-                               tags=["night_with_stars"], prioritaet=4)
+                               tags=["night_with_stars"], prioritaet=4, klick_url=app_url)
         print(f"Nachricht gesendet ({len(meldungen)} Treffer).")
     elif args.test:
         benachrichtigung.sende(server, topic, "Nachtwecker-Test",
                                "Die Verbindung klappt! Aktuell ist aber keine gute Nacht in Sicht.",
-                               tags=["white_check_mark"])
+                               tags=["white_check_mark"], klick_url=app_url)
         print("Testnachricht gesendet.")
     else:
         print("Keine gute Nacht in Sicht – keine Nachricht.")

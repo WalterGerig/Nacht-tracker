@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <title>Klare-Nacht-Wecker</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Nachtwecker</h1>
+    <nav>
+      <button class="tab aktiv" data-tab="naechte">Nächte</button>
+      <button class="tab" data-tab="einstellungen">Einstellungen</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="naechte">
+      <p id="stand" class="leise"></p>
+      <div id="orte-liste"></div>
+      <div class="knopfreihe">
+        <button id="jetzt-pruefen">Jetzt neu prüfen</button>
+        <button id="neu-laden" class="zweit">Neu laden</button>
+      </div>
+    </section>
+
+    <section id="einstellungen" hidden>
+      <div id="token-bereich" class="karte">
+        <h2>Zugang zu GitHub</h2>
+        <p class="leise">Damit die App deine Einstellungen speichern darf, braucht sie einen
+          GitHub-Token. Er bleibt nur auf diesem Gerät gespeichert.</p>
+        <label>Repo <input id="repo" placeholder="Besitzer/Repo"></label>
+        <label>Token <input id="token" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+        <div class="knopfreihe">
+          <button id="token-speichern">Speichern</button>
+          <button id="token-loeschen" class="zweit">Token löschen</button>
+        </div>
+      </div>
+
+      <div id="config-bereich" hidden>
+        <div class="karte">
+          <h2>Orte</h2>
+          <div id="orte-form"></div>
+          <button id="ort-neu" class="zweit">+ Ort hinzufügen</button>
+        </div>
+        <div id="werte-form"></div>
+        <div class="knopfreihe klebend">
+          <button id="config-speichern">Einstellungen speichern</button>
+          <button id="test-senden" class="zweit">Testnachricht</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="meldung" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

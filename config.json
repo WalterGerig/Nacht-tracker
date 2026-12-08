@@ -1,6 +1,7 @@
 {
   "zeitzone": "Europe/Berlin",
   "ntfy_server": "https://ntfy.sh",
+  "app_url": "https://waltergerig.github.io/Nacht-tracker/",
   "benachrichtigung": {
     "ab_score": 60,
     "naechte": 2
